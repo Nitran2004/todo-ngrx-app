@@ -1,0 +1,9 @@
+.loading {
+  text-align: center;
+  padding: 20px;
+  background-color: #fff3cd;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  color: #856404;
+  font-weight: bold;
+}
